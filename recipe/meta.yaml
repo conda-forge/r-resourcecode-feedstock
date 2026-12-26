@@ -3,7 +3,7 @@
 
 package:
   name: r-resourcecode
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3a95fd6e61d7c8d2f4b1238e7fa6cb0010ea0eee84cb97fb903112ac28de1a8a
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
